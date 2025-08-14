@@ -1,4 +1,4 @@
 -Home
-- [polybar](polybar)
-- [fixing arch boot error] (booterror)
-- [How to install xborders] (how-to-install-xborders)
+- [polybar](installing polybar)
+- [fixing arch boot error] (fix boot error)
+- [How to install xborders] (how to install xborders)
